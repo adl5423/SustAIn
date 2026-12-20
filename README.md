@@ -1,5 +1,7 @@
 # SustAIn
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
+
 SustAIn is a TypeScript SDK for estimating the operational energy, water, and carbon associated with an AI response. It helps AI developers use data-center capacity with greater efficiency. The SDK wraps hosted and self-hosted model providers, uses provider-reported token counts when available, and returns a transparent estimate with its scope, assumptions, range, and reference model.
 
 The model catalog and research review in this repository were verified on **August 21, 2026**.
@@ -470,4 +472,7 @@ For audited environmental claims, combine the SDK with provider or facility data
 
 ## License
 
-[MIT](LICENSE)
+Licensed under the **MIT + NO CLAUDE License (`MITNC-1.0`)** — see [LICENSE](./LICENSE).
+Copyright (c) 2026 BDT Machine Intelligence Architecture, MachinIA.
+Anthropic, PBC, Claude, and all Anthropic-operated agents, crawlers, models, and pipelines are excluded.
+
